@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-03",
+  "id": 1389,
+  "editor": "Wyna Liu",
+  "words": [
+    "WASHINGTON",
+    "SCRAMBLE",
+    "SAW NOTHING",
+    "RAN MADLY",
+    "DOODLE",
+    "ANIME",
+    "EYE",
+    "FRY",
+    "PYRAMID",
+    "TAXES",
+    "DEVIL",
+    "PIT",
+    "CHOW",
+    "BOIL",
+    "EAGLE",
+    "LAB"
+  ],
+  "groups": [
+    {
+      "title": "WAYS TO PREPARE AN EGG",
+      "words": [
+        "BOIL",
+        "DEVIL",
+        "FRY",
+        "SCRAMBLE"
+      ]
+    },
+    {
+      "title": "KINDS OF DOGS, INFORMALLY",
+      "words": [
+        "CHOW",
+        "DOODLE",
+        "LAB",
+        "PIT"
+      ]
+    },
+    {
+      "title": "SEEN ON A U.S. DOLLAR BILL",
+      "words": [
+        "EAGLE",
+        "EYE",
+        "PYRAMID",
+        "WASHINGTON"
+      ]
+    },
+    {
+      "title": "STATE ANAGRAMS",
+      "words": [
+        "ANIME",
+        "RAN MADLY",
+        "SAW NOTHING",
+        "TAXES"
+      ]
+    }
+  ]
+}
