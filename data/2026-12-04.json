@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-04",
+  "id": 1386,
+  "editor": "Wyna Liu",
+  "words": [
+    "THROWN",
+    "RANK",
+    "CAST",
+    "RATING",
+    "ORDER",
+    "LIEU",
+    "RIPE",
+    "CLASS",
+    "JAWN",
+    "FUNKY",
+    "FAMILY",
+    "RUNTIME",
+    "FOUL",
+    "SYNOPSIS",
+    "CANNES",
+    "KINGDOM"
+  ],
+  "groups": [
+    {
+      "title": "STINKY",
+      "words": [
+        "FOUL",
+        "FUNKY",
+        "RANK",
+        "RIPE"
+      ]
+    },
+    {
+      "title": "MOVIE LISTING INFO",
+      "words": [
+        "CAST",
+        "RATING",
+        "RUNTIME",
+        "SYNOPSIS"
+      ]
+    },
+    {
+      "title": "TAXONOMIC RANKS",
+      "words": [
+        "CLASS",
+        "FAMILY",
+        "KINGDOM",
+        "ORDER"
+      ]
+    },
+    {
+      "title": "HOMOPHONES OF SLANG FOR TOILET",
+      "words": [
+        "CANNES",
+        "JAWN",
+        "LIEU",
+        "THROWN"
+      ]
+    }
+  ]
+}
