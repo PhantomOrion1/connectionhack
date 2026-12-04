@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-05",
+  "id": 1392,
+  "editor": "Wyna Liu",
+  "words": [
+    "JACK",
+    "LINE",
+    "PORTABLE",
+    "MAC",
+    "POD",
+    "PAD",
+    "COCKPIT",
+    "PHONE",
+    "CUSHION",
+    "BUSTER",
+    "AIRLOCK",
+    "ALABAMA CITY",
+    "CALDER SCULPTURE",
+    "INSULATE",
+    "BUB",
+    "THRUSTER"
+  ],
+  "groups": [
+    {
+      "title": "ADD PROTECTIVE MATERIAL TO",
+      "words": [
+        "CUSHION",
+        "INSULATE",
+        "LINE",
+        "PAD"
+      ]
+    },
+    {
+      "title": "WAYS TO BRUSQUELY ADDRESS A STRANGER",
+      "words": [
+        "BUB",
+        "BUSTER",
+        "JACK",
+        "MAC"
+      ]
+    },
+    {
+      "title": "SPACESHIP FEATURES",
+      "words": [
+        "AIRLOCK",
+        "COCKPIT",
+        "POD",
+        "THRUSTER"
+      ]
+    },
+    {
+      "title": "WHAT \"MOBILE\" MIGHT REFER TO",
+      "words": [
+        "ALABAMA CITY",
+        "CALDER SCULPTURE",
+        "PHONE",
+        "PORTABLE"
+      ]
+    }
+  ]
+}
