@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-06",
+  "id": 1390,
+  "editor": "Wyna Liu",
+  "words": [
+    "TEAPOT",
+    "FIGHTER",
+    "LETTER",
+    "STAMP",
+    "ADDRESS",
+    "SIGNATURE",
+    "LEGAL",
+    "TABLOID",
+    "DISPATCH",
+    "WATER COOLER",
+    "CALLING CARD",
+    "SMARTS",
+    "GRAPEVINE",
+    "COMMUNICATION",
+    "HALLMARK",
+    "MISSIVE"
+  ],
+  "groups": [
+    {
+      "title": "WRITTEN MESSAGE",
+      "words": [
+        "COMMUNICATION",
+        "DISPATCH",
+        "LETTER",
+        "MISSIVE"
+      ]
+    },
+    {
+      "title": "IDENTIFYING TRAIT",
+      "words": [
+        "CALLING CARD",
+        "HALLMARK",
+        "SIGNATURE",
+        "STAMP"
+      ]
+    },
+    {
+      "title": "PLACES TO GET THE TEA",
+      "words": [
+        "GRAPEVINE",
+        "TABLOID",
+        "TEAPOT",
+        "WATER COOLER"
+      ]
+    },
+    {
+      "title": "STREET ___",
+      "words": [
+        "ADDRESS",
+        "FIGHTER",
+        "LEGAL",
+        "SMARTS"
+      ]
+    }
+  ]
+}
