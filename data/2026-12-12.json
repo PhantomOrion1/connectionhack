@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-12",
+  "id": 1388,
+  "editor": "Wyna Liu",
+  "words": [
+    "URCHIN",
+    "SAKE",
+    "SINISTER",
+    "HEDGEHOG",
+    "GOOD",
+    "VERMOUTH",
+    "HIGHBROW",
+    "PORT",
+    "GORILLA",
+    "BENEFIT",
+    "LEFT",
+    "INTEREST",
+    "DIAGNOSE",
+    "PLUMBER",
+    "WEST",
+    "TOMB RAIDER"
+  ],
+  "groups": [
+    {
+      "title": "PERSONAL WELL-BEING",
+      "words": [
+        "BENEFIT",
+        "GOOD",
+        "INTEREST",
+        "SAKE"
+      ]
+    },
+    {
+      "title": "VIDEO GAME PROTAGONISTS, DESCRIPTIVELY",
+      "words": [
+        "GORILLA",
+        "HEDGEHOG",
+        "PLUMBER",
+        "TOMB RAIDER"
+      ]
+    },
+    {
+      "title": "LEFT, IN DIFFERENT CONTEXTS",
+      "words": [
+        "LEFT",
+        "PORT",
+        "SINISTER",
+        "WEST"
+      ]
+    },
+    {
+      "title": "ENDING IN PARTS OF THE FACE",
+      "words": [
+        "DIAGNOSE",
+        "HIGHBROW",
+        "URCHIN",
+        "VERMOUTH"
+      ]
+    }
+  ]
+}
