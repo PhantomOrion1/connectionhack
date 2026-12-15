@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "id": 1409,
+  "editor": "Wyna Liu",
+  "words": [
+    "WAYNE'S",
+    "WORLD",
+    "PARTY",
+    "TIME",
+    "GALAXY",
+    "VARIETY",
+    "BAND",
+    "LESSONS",
+    "WIRED",
+    "KART",
+    "TAPIRS",
+    "TEAM",
+    "RESEEDS",
+    "SQUAD",
+    "ESQUIRE",
+    "BROS."
+  ],
+  "groups": [
+    {
+      "title": "GROUP",
+      "words": [
+        "BAND",
+        "PARTY",
+        "SQUAD",
+        "TEAM"
+      ]
+    },
+    {
+      "title": "MAGAZINES",
+      "words": [
+        "ESQUIRE",
+        "TIME",
+        "VARIETY",
+        "WIRED"
+      ]
+    },
+    {
+      "title": "SUPER MARIO ___ GAMES",
+      "words": [
+        "BROS.",
+        "GALAXY",
+        "KART",
+        "WORLD"
+      ]
+    },
+    {
+      "title": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+      "words": [
+        "LESSONS",
+        "RESEEDS",
+        "TAPIRS",
+        "WAYNE'S"
+      ]
+    }
+  ]
+}
