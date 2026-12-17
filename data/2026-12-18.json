@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "id": 1411,
+  "editor": "Wyna Liu",
+  "words": [
+    "SONIC",
+    "BAND",
+    "MONKEY",
+    "HORSE",
+    "BARS",
+    "TAILS",
+    "TACKS",
+    "KNUCKLES",
+    "AUDIO",
+    "CUFFS",
+    "RINGS",
+    "COLLAR",
+    "ACOUSTIC",
+    "BEAM",
+    "LAPELS",
+    "PHONIC"
+  ],
+  "groups": [
+    {
+      "title": "RELATING TO SOUND",
+      "words": [
+        "ACOUSTIC",
+        "AUDIO",
+        "PHONIC",
+        "SONIC"
+      ]
+    },
+    {
+      "title": "GYMNASTICS APPARATUS",
+      "words": [
+        "BARS",
+        "BEAM",
+        "HORSE",
+        "RINGS"
+      ]
+    },
+    {
+      "title": "PARTS OF A TAILCOAT",
+      "words": [
+        "COLLAR",
+        "CUFFS",
+        "LAPELS",
+        "TAILS"
+      ]
+    },
+    {
+      "title": "BRASS ___",
+      "words": [
+        "BAND",
+        "KNUCKLES",
+        "MONKEY",
+        "TACKS"
+      ]
+    }
+  ]
+}
