@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-19",
+  "id": 1408,
+  "editor": "Wyna Liu",
+  "words": [
+    "GREEN",
+    "FISH",
+    "COMMON",
+    "AQUARIUM",
+    "ARIEL",
+    "FILTER",
+    "QUAD",
+    "LEG",
+    "FERRET",
+    "TAG",
+    "CANCEL",
+    "FUMBLE",
+    "STICKER",
+    "SQUARE",
+    "ROOT",
+    "CAPTION"
+  ],
+  "groups": [
+    {
+      "title": "OPEN PUBLIC SPACES",
+      "words": [
+        "COMMON",
+        "GREEN",
+        "QUAD",
+        "SQUARE"
+      ]
+    },
+    {
+      "title": "SOCIAL MEDIA PIC ADD-ONS",
+      "words": [
+        "CAPTION",
+        "FILTER",
+        "STICKER",
+        "TAG"
+      ]
+    },
+    {
+      "title": "RUMMAGE (AROUND)",
+      "words": [
+        "FERRET",
+        "FISH",
+        "FUMBLE",
+        "ROOT"
+      ]
+    },
+    {
+      "title": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+      "words": [
+        "AQUARIUM",
+        "ARIEL",
+        "CANCEL",
+        "LEG"
+      ]
+    }
+  ]
+}
