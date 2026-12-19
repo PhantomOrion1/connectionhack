@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-20",
+  "id": 1407,
+  "editor": "Wyna Liu",
+  "words": [
+    "KING",
+    "CHIPMUNK",
+    "CRAYON",
+    "DINGHY",
+    "LINER",
+    "DENTIST",
+    "ANGEL",
+    "DUGOUT",
+    "CLIPPER",
+    "MOUND",
+    "STAIN",
+    "RAM",
+    "NICKEL",
+    "BULLPEN",
+    "GLOSS",
+    "BLEACHERS"
+  ],
+  "groups": [
+    {
+      "title": "BALLPARK AREAS",
+      "words": [
+        "BLEACHERS",
+        "BULLPEN",
+        "DUGOUT",
+        "MOUND"
+      ]
+    },
+    {
+      "title": "LIP MAKEUP FORMATS",
+      "words": [
+        "CRAYON",
+        "GLOSS",
+        "LINER",
+        "STAIN"
+      ]
+    },
+    {
+      "title": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+      "words": [
+        "ANGEL",
+        "CLIPPER",
+        "KING",
+        "RAM"
+      ]
+    },
+    {
+      "title": "STARTING WITH MINOR IMPERFECTIONS",
+      "words": [
+        "CHIPMUNK",
+        "DENTIST",
+        "DINGHY",
+        "NICKEL"
+      ]
+    }
+  ]
+}
