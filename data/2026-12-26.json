@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-26",
+  "id": 1417,
+  "editor": "Wyna Liu",
+  "words": [
+    "BOB",
+    "FRY",
+    "NON",
+    "NOD",
+    "TOT",
+    "MOM",
+    "BOP",
+    "DIS",
+    "BLUE",
+    "SKIN",
+    "UN",
+    "BOUNCE",
+    "SKINNY",
+    "ANTI",
+    "BOYFRIEND",
+    "CHIP"
+  ],
+  "groups": [
+    {
+      "title": "NEGATIVE PREFIXES",
+      "words": [
+        "ANTI",
+        "DIS",
+        "NON",
+        "UN"
+      ]
+    },
+    {
+      "title": "MOVE UP AND DOWN",
+      "words": [
+        "BOB",
+        "BOP",
+        "BOUNCE",
+        "NOD"
+      ]
+    },
+    {
+      "title": "KINDS OF JEANS",
+      "words": [
+        "BLUE",
+        "BOYFRIEND",
+        "MOM",
+        "SKINNY"
+      ]
+    },
+    {
+      "title": "UNIT OF A POTATO-BASED SNACK",
+      "words": [
+        "CHIP",
+        "FRY",
+        "SKIN",
+        "TOT"
+      ]
+    }
+  ]
+}
