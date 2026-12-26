@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "id": 1419,
+  "editor": "Wyna Liu",
+  "words": [
+    "LOG",
+    "JAM",
+    "HAYWIRE",
+    "RECORD",
+    "SCRAPE",
+    "SCRATCH",
+    "SCREEN",
+    "SAMPLE",
+    "MIX",
+    "FIX",
+    "GRATE",
+    "EUROPE",
+    "AMICABLE",
+    "PICKLE",
+    "LOOP",
+    "POKER"
+  ],
+  "groups": [
+    {
+      "title": "TOUGH SITUATION",
+      "words": [
+        "FIX",
+        "JAM",
+        "PICKLE",
+        "SCRAPE"
+      ]
+    },
+    {
+      "title": "SEEN AROUND A FIREPLACE",
+      "words": [
+        "GRATE",
+        "LOG",
+        "POKER",
+        "SCREEN"
+      ]
+    },
+    {
+      "title": "THINGS A DJ MIGHT DO",
+      "words": [
+        "LOOP",
+        "MIX",
+        "SAMPLE",
+        "SCRATCH"
+      ]
+    },
+    {
+      "title": "ENDING IN BINDING MATERIALS",
+      "words": [
+        "AMICABLE",
+        "EUROPE",
+        "HAYWIRE",
+        "RECORD"
+      ]
+    }
+  ]
+}
