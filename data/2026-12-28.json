@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-28",
+  "id": 1432,
+  "editor": "Wyna Liu",
+  "words": [
+    "MOBILE",
+    "HOOP",
+    "BEAD",
+    "STUD",
+    "FLOSS",
+    "DROP",
+    "BRACE",
+    "PIÑATA",
+    "NEEDLE",
+    "CHANDELIER",
+    "TEAR",
+    "FABRIC",
+    "STRUT",
+    "MISTLETOE",
+    "POST",
+    "GLOBULE"
+  ],
+  "groups": [
+    {
+      "title": "SMALL BIT OF LIQUID",
+      "words": [
+        "BEAD",
+        "DROP",
+        "GLOBULE",
+        "TEAR"
+      ]
+    },
+    {
+      "title": "THINGS SUSPENDED OVERHEAD",
+      "words": [
+        "CHANDELIER",
+        "MISTLETOE",
+        "MOBILE",
+        "PIÑATA"
+      ]
+    },
+    {
+      "title": "STRUCTURAL SUPPORTS",
+      "words": [
+        "BRACE",
+        "POST",
+        "STRUT",
+        "STUD"
+      ]
+    },
+    {
+      "title": "EMBROIDERY SUPPLIES",
+      "words": [
+        "FABRIC",
+        "FLOSS",
+        "HOOP",
+        "NEEDLE"
+      ]
+    }
+  ]
+}
