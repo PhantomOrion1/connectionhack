@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "id": 1430,
+  "editor": "Wyna Liu",
+  "words": [
+    "SUPERSONIC",
+    "MAN",
+    "OUT OF",
+    "YOU",
+    "DOUGH",
+    "MINUS",
+    "DOGS",
+    "LIGHTNING",
+    "TIGRIS",
+    "FURIOUS",
+    "PHILLY",
+    "WIGHT",
+    "SANS",
+    "SKYE",
+    "METEORIC",
+    "LACKING"
+  ],
+  "groups": [
+    {
+      "title": "WITHOUT",
+      "words": [
+        "LACKING",
+        "MINUS",
+        "OUT OF",
+        "SANS"
+      ]
+    },
+    {
+      "title": "VERY FAST",
+      "words": [
+        "FURIOUS",
+        "LIGHTNING",
+        "METEORIC",
+        "SUPERSONIC"
+      ]
+    },
+    {
+      "title": "ISLE OF ___",
+      "words": [
+        "DOGS",
+        "MAN",
+        "SKYE",
+        "WIGHT"
+      ]
+    },
+    {
+      "title": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+      "words": [
+        "DOUGH",
+        "PHILLY",
+        "TIGRIS",
+        "YOU"
+      ]
+    }
+  ]
+}
