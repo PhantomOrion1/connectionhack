@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-02",
+  "id": 1427,
+  "editor": "Wyna Liu",
+  "words": [
+    "BUDDY",
+    "BUMBLE",
+    "MINI",
+    "COOPER",
+    "HONEY",
+    "COOKIE",
+    "CARPENTER",
+    "TIP",
+    "BABY",
+    "BOBBLE",
+    "MASON",
+    "LUTHIER",
+    "BLOW",
+    "SWEAR",
+    "JOINER",
+    "MUFF"
+  ],
+  "groups": [
+    {
+      "title": "FLUB",
+      "words": [
+        "BLOW",
+        "BOBBLE",
+        "BUMBLE",
+        "MUFF"
+      ]
+    },
+    {
+      "title": "KINDS OF JARS",
+      "words": [
+        "COOKIE",
+        "MASON",
+        "SWEAR",
+        "TIP"
+      ]
+    },
+    {
+      "title": "WOODWORKING TRADES",
+      "words": [
+        "CARPENTER",
+        "COOPER",
+        "JOINER",
+        "LUTHIER"
+      ]
+    },
+    {
+      "title": "___MOON GETAWAYS",
+      "words": [
+        "BABY",
+        "BUDDY",
+        "HONEY",
+        "MINI"
+      ]
+    }
+  ]
+}
